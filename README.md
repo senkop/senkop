@@ -87,11 +87,11 @@
   <tr>
     <td align="center" width="215"><b>2024</b><br/>229</td>
     <td align="center" width="215"><b>2025</b><br/>1,756</td>
-    <td align="center" width="215"><b>2026</b><br/>2,543 so far</td>
+    <td align="center" width="215"><b>2026</b><br/>2,543</td>
   </tr>
 </table>
 
-<p align="center"><sub>Contributions per year, private work included. Updated automatically on Dec 31, 2026.</sub></p>
+<p align="center"><sub>Contributions per year, private work included. Updated automatically on Jan 1, 2027.</sub></p>
 <!--STATS:END-->
 
 ---
